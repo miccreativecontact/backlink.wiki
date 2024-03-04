@@ -1,0 +1,2 @@
+Việc chặn quảng cáo trên Facebook sẽ giúp bạn không bị làm phiền bởi các bài đăng của doanh nghiệp. Vậy làm sao để có thể chặn quảng cáo Facebook trên thiết bị của mình? Tham khảo ngay bài viết dưới đây của [MIC Creative](https://miccreative.vn/) để bỏ túi [cách chặn quảng cáo trên Facebook](https://miccreative.vn/huong-dan-cach-chan-quang-cao-tren-facebook/) hiệu quả và đơn giản nhất bạn nhé.
+Đọc thêm: [https://miccreative.vn/huong-dan-cach-chan-quang-cao-tren-facebook/](https://miccreative.vn/huong-dan-cach-chan-quang-cao-tren-facebook/)
