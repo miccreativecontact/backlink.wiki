@@ -1,0 +1,2 @@
+Ads Library Facebook hay thường được gọi là Facebook Library, là một công cụ vô cùng quan trọng giúp các doanh nghiệp nắm bắt thông tin về chiến dịch quảng cáo của đối thủ trên Facebook. Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá thêm về [thư viện quảng cáo Facebook](https://miccreative.vn/cach-su-dung-thu-vien-quang-cao-facebook-library/) trong bài viết này để hiểu rõ hơn về công cụ hữu ích này!
+Đọc thêm: [https://miccreative.vn/cach-su-dung-thu-vien-quang-cao-facebook-library/](https://miccreative.vn/cach-su-dung-thu-vien-quang-cao-facebook-library/)
