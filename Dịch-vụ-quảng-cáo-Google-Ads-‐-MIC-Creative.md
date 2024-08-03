@@ -2,7 +2,7 @@
 Tiếp cận 50 TRIỆU KHÁCH HÀNG
 Đẩy mạnh lưu lượng TRUY CẬP WEBSITE
 Tăng trưởng doanh số nhờ quảng cáo HIỆU QUẢ
-## TIẾP CẬN KHÁCH HÀNG, BỨT PHÁ DOANH THU VỚI QUẢNG CÁO GOOGLE
+TIẾP CẬN KHÁCH HÀNG, BỨT PHÁ DOANH THU VỚI QUẢNG CÁO GOOGLE
 PHỦ RỘNG THƯƠNG HIỆU
 Chạy quảng cáo Google đưa thương hiệu, sản phẩm đến với khách hàng mục tiêu đúng thời điểm từ đó tạo tiền đề nâng cao độ nhận diện thương hiệu
 
