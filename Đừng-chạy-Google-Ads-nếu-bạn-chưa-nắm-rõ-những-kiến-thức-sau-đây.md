@@ -1,0 +1,2 @@
+Quảng cáo Google Ads là một trong số các hoạt động Marketing cơ bản được hầu hết mọi doanh nghiệp trên toàn cầu sử dụng để gia tăng doanh số, tên tuổi thương hiệu. Nếu bạn muốn tìm hiểu [“](https://miccreative.vn/google-ads-la-gi/)[Google Ads là gì](https://miccreative.vn/google-ads-la-gi/)[?”](https://miccreative.vn/google-ads-la-gi/), bài viết này của [MIC Creative](https://miccreative.vn/) sẽ dành cho bạn, giúp bạn có hiểu biết cơ bản về dịch vụ này của Google nhé
+https://miccreative.vn/google-ads-la-gi/#ftoc-heading-5
