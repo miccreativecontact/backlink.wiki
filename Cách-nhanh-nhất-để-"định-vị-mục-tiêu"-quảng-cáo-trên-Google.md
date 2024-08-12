@@ -1,0 +1,2 @@
+Trước khi triển khai một chiến dịch quảng cáo trên Google Ads, việc đặt mục tiêu rõ ràng là vô cùng quan trọng, giúp bạn xác định được kết quả cần đạt được từ chiến dịch này. Bài viết này của [MIC Creative](https://miccreative.vn/) sẽ giúp bạn hiểu rõ hơn về cách xác định [mục tiêu quảng cáo Google Ads](https://miccreative.vn/muc-tieu-quang-cao-google-ads/) hiệu quả và chính xác nhất. 
+Đọc thêm: https://miccreative.vn/muc-tieu-quang-cao-google-ads/
