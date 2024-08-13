@@ -1,0 +1,2 @@
+Google Analytics được biết đến là công cụ vô cùng hữu ích không chỉ với hoạt động quản trị Website, mà còn hỗ trợ tối ưu các chiến dịch Google Ads. Nếu bạn vẫn chưa sở hữu cộng cụ trên, hãy cùng [MIC Creative](https://miccreative.vn/) tìm hiểu ngay [hướng dẫn cài đặt Google Analytics](https://miccreative.vn/cai-dat-google-analytics/) trong bài viết này nhé.
+Đọc thêm: https://miccreative.vn/cai-dat-google-analytics/
