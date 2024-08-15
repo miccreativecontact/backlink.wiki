@@ -1,0 +1,2 @@
+Google mang đến vô số loại hình quảng cáo Google Ads, mỗi loại đều có mục tiêu riêng và cách hoạt động riêng biệt. Hiểu rõ và chọn đúng loại chiến dịch là chìa khóa giúp bạn khai thác triệt để sức mạnh của nền tảng này. Cùng [MIC Creative ](https://miccreative.vn/) khám phá [các loại chiến dịch Google Ads](https://miccreative.vn/cac-loai-chien-dich-trong-google-ads/) và tìm hiểu khi nào nên sử dụng chúng để đạt hiệu quả tối ưu trong bài viết dưới đây!
+https://miccreative.vn/cac-loai-chien-dich-trong-google-ads/
