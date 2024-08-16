@@ -1,0 +1,2 @@
+Chiến dịch Thông minh là giải pháp tự động hóa sử dụng công nghệ và trí tuệ nhân tạo để tối ưu hóa mọi khía cạnh quảng cáo. Nhờ đó, doanh nghiệp tiết kiệm được thời gian và công sức, nâng cao hiệu quả từ phân bổ ngân sách đến hiển thị mà không cần thao tác thủ công. Hãy cùng [MIC Creative](https://miccreative.vn/) khám phá cách hoạt động và [hướng dẫn tạo chiến dịch Thông minh](https://miccreative.vn/chien-dich-thong-minh-google-ads/) chi tiết trong bài viết dưới đây.
+https://miccreative.vn/chien-dich-thong-minh-google-ads/
